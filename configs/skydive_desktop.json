@@ -1,0 +1,9 @@
+{
+  "product": "OpenAI Skydive AI",
+  "release_date": "2026-12-14",
+  "backbone_model": "gpt-6.1-terra",
+  "primary_host": "macos-chatgpt-desktop",
+  "speedup_factor": "10x-26x",
+  "double_escape_abort": true,
+  "draw_screen_annotations": true
+}

@@ -1,0 +1,9 @@
+{
+  "name": "skydive-ai-desktop",
+  "version": "1.14.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check:skydive": "node --experimental-strip-types src/cli.ts"
+  }
+}
